@@ -9,7 +9,7 @@
 [![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aimanhossainalif/gallery-app/raw/main/Gallery.apk)
 
 ![Platform](https://img.shields.io/badge/platform-Android%2013%2B%20·%2064--bit-3DDC84?style=flat-square)
-![Version](https://img.shields.io/badge/version-2.0.1-0a84ff?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.1-0a84ff?style=flat-square)
 ![Size](https://img.shields.io/badge/size-215%20MB%2C%20works%20offline-8e8e93?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free%2C%20no%20ads-ff9f0a?style=flat-square)
 
@@ -30,6 +30,7 @@ Most Android galleries look flat, show ads or push your photos to a cloud. Galle
 - 🤏 **Pinch to zoom the grid** — from one photo per row to fifteen. The photo under your fingers stays put and the rest fades in around it.
 - 🗓️ **Years, Months, All** — jump through your whole library, or filter by favorites, photos, videos and edited.
 - 👆 **Hold for preview and menu** — share, favorite, copy, edit, duplicate, hide, rate, add to an album or delete.
+- 📤 **Glass share sheet** — shows the apps on your phone that can take the photo, video or text. The ones you used last come first, and **More** opens the rest.
 - 🔎 **Search and albums** — make your own albums, mark favorites and give star ratings.
 - 🎞️ **Memories** — picks photos from your past and plays them for you.
 - 👯 **Duplicates** — finds the same photo saved twice, keeps one and moves the rest to Recently Deleted.

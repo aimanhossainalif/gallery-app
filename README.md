@@ -9,7 +9,7 @@
 [![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aimanhossainalif/gallery-app/raw/main/Gallery.apk)
 
 ![Platform](https://img.shields.io/badge/platform-Android%2013%2B%20·%2064--bit-3DDC84?style=flat-square)
-![Version](https://img.shields.io/badge/version-2.1.1-0a84ff?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.2-0a84ff?style=flat-square)
 ![Size](https://img.shields.io/badge/size-215%20MB%2C%20works%20offline-8e8e93?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free%2C%20no%20ads-ff9f0a?style=flat-square)
 
@@ -26,6 +26,7 @@ Most Android galleries look flat, show ads or push your photos to a cloud. Galle
 ### Library
 
 - 🫧 **Liquid glass everywhere** — buttons, menus and bars refract and blur what is behind them, in light and dark.
+- 👆 **Glass that feels your touch** — buttons and menus swell, lean to your finger and light up where you press, then swing back.
 - ⚡ **Smooth at your screen's speed** — the app asks for your display's highest refresh rate by itself. Nothing to set.
 - 🤏 **Pinch to zoom the grid** — from one photo per row to fifteen. The photo under your fingers stays put and the rest fades in around it.
 - 🗓️ **Years, Months, All** — jump through your whole library, or filter by favorites, photos, videos and edited.

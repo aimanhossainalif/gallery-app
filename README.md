@@ -9,7 +9,7 @@
 [![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aimanhossainalif/gallery-app/raw/main/Gallery.apk)
 
 ![Platform](https://img.shields.io/badge/platform-Android%2013%2B%20·%2064--bit-3DDC84?style=flat-square)
-![Version](https://img.shields.io/badge/version-2.1-0a84ff?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.1.1-0a84ff?style=flat-square)
 ![Size](https://img.shields.io/badge/size-215%20MB%2C%20works%20offline-8e8e93?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free%2C%20no%20ads-ff9f0a?style=flat-square)
 
